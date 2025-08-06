@@ -109,3 +109,91 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+# Machine Learning / AI specific files
+*.pt
+*.pth
+*.onnx
+*.pb
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# YOLOv8 specific
+runs/
+datasets/
+weights/
+models/
+
+# Video/Image files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# Large data files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# History files
+.history
+
+# Norfair tracking outputs
+tracks/
+tracking_results/
+
+# Output directories
+output/
+results/
+inference/
+detections/
+
+# Logs and monitoring
+*.log
+logs/
+tensorboard/
+wandb/
+
+# Configuration files with sensitive data
+config.ini
+secrets.json
+credentials.json
+
+# Backup files
+*.bak
+*.backup
+*.old
